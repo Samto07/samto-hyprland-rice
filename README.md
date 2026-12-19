@@ -1,2 +1,1 @@
-# my hyprland rice
-this is my hyprland rice
+belajar belajar dan belajar 
